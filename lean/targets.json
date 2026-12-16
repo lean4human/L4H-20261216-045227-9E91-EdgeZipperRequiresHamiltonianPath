@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-045227-9E91-EdgeZipperRequiresHamiltonianPath",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "70e21859024deadf8217af179f662522971d83277fb4596acab31ceeb18523c2",
+      "source": {
+        "revision": "5964275cae589115d454aa1293d5a9cf01013291",
+        "path": "README.md",
+        "sha256": "a02b79004d942c559e5b82298756f5a49b48b9f66211f2e2f2dbd8cefbf83989",
+        "authors": [
+          "G. C. Shephard"
+        ],
+        "locator": "Problem 77, Partial and Related Results, necessary condition",
+        "prior_credit": "In the extended CCCG 2010 paper, Erik D. Demaine, Martin L. Demaine, Anna Lubiw, Arlo Shallit and Jonah L. Shallit credit G. C. Shephard for this necessary condition. TOPP 77 states it under partial results."
+      },
+      "reading": {
+        "en": {
+          "statement": "If the edge graph of a convex polyhedron $P$ has no Hamiltonian path, then $P$ has no zipper unfolding along edges.",
+          "title": "An edge zipper requires a Hamiltonian path",
+          "value": "One can rule out all edge zippers by checking a finite graph."
+        },
+        "zh": {
+          "statement": "若凸多面体 $P$ 的棱图没有哈密顿路径，则 $P$ 无法沿棱作拉链展开。",
+          "title": "沿棱拉链展开必须有哈密顿路径",
+          "value": "检查有限棱图就可能排除全部沿棱拉链展开。"
+        }
+      }
+    }
+  }
 }
