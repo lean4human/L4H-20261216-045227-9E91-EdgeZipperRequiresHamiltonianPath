@@ -1,0 +1,49 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Adjacent vertices in the list are distinct and each vertex is covered exactly once.",
+      "clause": "edges",
+      "conclusion": "Every cut boundary image lies in a line segment between exposed adjacent vertices in the target using the same polyhedron.",
+      "definitions": "Every cut boundary image lies in a line segment between exposed adjacent vertices.",
+      "dependencies": "The construction uses real affine maps, convex hulls and Euclidean distances on finite-dimensional spaces.",
+      "hypotheses": "The same hull assumptions apply and the path hypothesis is negated.",
+      "nonvacuity": "The rhombic dodecahedron is a convex input whose graph lacks a spanning path.",
+      "quantifiers": "Every such vertex set is tested under the absence of a spanning path in its edge graph.",
+      "scope_and_credit": "The fixed Problem 77 entry and the original Demaine et al. paper supply the geometric scope and credit.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Adjacent vertices in the list are distinct and each vertex is covered exactly once.",
+      "clause": "graph",
+      "conclusion": "A nodup list contains precisely the vertices and successive entries form exposed edges in the target using the same polyhedron.",
+      "definitions": "A nodup list contains precisely the vertices and successive entries form exposed edges.",
+      "dependencies": "The construction uses real affine maps, convex hulls and Euclidean distances on finite-dimensional spaces.",
+      "hypotheses": "The same hull assumptions apply and the path hypothesis is negated.",
+      "nonvacuity": "The rhombic dodecahedron is a convex input whose graph lacks a spanning path.",
+      "quantifiers": "Every such vertex set is tested under the absence of a spanning path in its edge graph.",
+      "scope_and_credit": "The fixed Problem 77 entry and the original Demaine et al. paper supply the geometric scope and credit.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Adjacent vertices in the list are distinct and each vertex is covered exactly once.",
+      "clause": "obstruction",
+      "conclusion": "An edge zipper is excluded if no spanning simple path in the exposed-edge graph exists in the target using the same polyhedron.",
+      "definitions": "An edge zipper is excluded if no spanning simple path in the exposed-edge graph exists.",
+      "dependencies": "The construction uses real affine maps, convex hulls and Euclidean distances on finite-dimensional spaces.",
+      "hypotheses": "The same hull assumptions apply and the path hypothesis is negated.",
+      "nonvacuity": "The rhombic dodecahedron is a convex input whose graph lacks a spanning path.",
+      "quantifiers": "Every such vertex set is tested under the absence of a spanning path in its edge graph.",
+      "scope_and_credit": "The fixed Problem 77 entry and the original Demaine et al. paper supply the geometric scope and credit.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "be83d5f4063031175eeeb933bf1176e58d05cffc43744070d348f45390137635",
+  "repository": "lean4human/L4H-20261216-045227-9E91-EdgeZipperRequiresHamiltonianPath",
+  "reviewer_operation": "site-review-R7Rx9zuT0hP3pmWX4qZ7ASCXJwARY-h0oy84UNcMzlU",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "If the cut is confined to the exposed edges, its simple image can be traversed in order. It visits each extreme vertex once and consecutive vertices are joined by an exposed edge. This gives the explicitly required nodup path through the vertex set. The necessary condition is stated in the fixed edition and its original paper. The target preserves the listed source conclusion and its geometric assumptions.",
+  "source_digest": "a02b79004d942c559e5b82298756f5a49b48b9f66211f2e2f2dbd8cefbf83989",
+  "target_id": "proposition"
+}
