@@ -1,0 +1,87 @@
+{
+  "clauses": [
+    {
+      "excerpt": "cuts follow edges",
+      "id": "edges",
+      "lean_fragment": "∃ v w, edge77 V v w ∧ X a ∈ convexHull ℝ {v,w}",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Hamiltonian path",
+      "id": "graph",
+      "lean_fragment": "l.Nodup ∧ (∀ x, x ∈ l ↔ x ∈ V) ∧ l.IsChain (edge77 V)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "has no zipper edge-unfolding",
+      "id": "obstruction",
+      "lean_fragment": "¬ path77 V → ¬ edgeZipper77 V",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-5964275cae589115d454aa1293d5a9cf01013291",
+  "reading": {
+    "en": {
+      "contribution": "One can rule out all edge zippers by checking a finite graph.",
+      "credit": "In the extended CCCG 2010 paper, Erik D. Demaine, Martin L. Demaine, Anna Lubiw, Arlo Shallit and Jonah L. Shallit credit G. C. Shephard for this necessary condition. TOPP 77 states it under partial results.",
+      "motivation": "List the vertices in order along the simple path. Two consecutive ones must share an edge because a change of edge requires passing through a vertex.",
+      "statement": "If the edge graph of a convex polyhedron $P$ has no Hamiltonian path, then $P$ has no zipper unfolding along edges.",
+      "title": "An edge zipper requires a Hamiltonian path"
+    },
+    "zh": {
+      "contribution": "检查有限棱图就可能排除全部沿棱拉链展开。",
+      "credit": "Erik D. Demaine、Martin L. Demaine、Anna Lubiw、Arlo Shallit 和 Jonah L. Shallit 在 CCCG 2010 论文扩展版第 2 节将这条必要条件归于 G. C. Shephard。TOPP 第 77 题也将其列入已知结果。",
+      "motivation": "按剪开路径的顺序列出全部顶点。路径换棱必须经过顶点，所以这份列表中相邻的顶点必共棱。",
+      "statement": "若凸多面体 $P$ 的棱图没有哈密顿路径，则 $P$ 无法沿棱作拉链展开。",
+      "title": "沿棱拉链展开必须有哈密顿路径"
+    }
+  },
+  "repository": "lean4human/L4H-20261216-045227-9E91-EdgeZipperRequiresHamiltonianPath",
+  "review_scope": {
+    "boundary_cases": "The planar boundary may touch itself or run along itself. No interior point can coincide with another point. The two endpoints of the cut are fixed by the boundary pairing.",
+    "correspondence": {
+      "conclusion": "No development has its entire cut path on the edge graph.",
+      "correspondence": "The closed affine triangles give continuity by pasting. Trace the bottom and right sides from one fixed corner to the other. The fiber rule gives injectivity on this arc and coverage of every vertex. Sort the finitely many vertex preimages. Between successive ones the image is connected and contains no vertex. Take one edge met there and a functional exposing it. On any other edge the maximum can occur only at a vertex, by strict convex combination. The first edge and the finite union of the others are closed, so the entire intervening image stays on the first edge. Continuity puts both successive vertices there. This gives the required list even if either end of the whole cut is inside an edge.",
+      "definitions": "A supporting linear functional attains its maximum on exactly the two endpoints of an edge among the vertices. A Hamiltonian path is a repetition-free list of all vertices with adjacent consecutive entries.",
+      "hypotheses": "Quantify over full-dimensional hulls and assume absence of a spanning simple path in the edge graph.",
+      "reviewer": "site-review-R7Rx9zuT0hP3pmWX4qZ7ASCXJwARY-h0oy84UNcMzlU",
+      "scope": "This implication gives a necessary condition only.",
+      "source_statement": "If the edge graph of a convex polyhedron $P$ has no Hamiltonian path, then $P$ has no zipper unfolding along edges."
+    },
+    "dependencies": "Convex hulls, affine maps, Euclidean distances, interiors and frontiers, supporting linear functionals and list chains.",
+    "domains": "Bounded full-dimensional convex polyhedra in real three-space. Each is recorded by its finite set of extreme vertices.",
+    "nonvacuity": "The rhombic dodecahedron is an example without a Hamiltonian path.",
+    "preparer": "site-publication-5964275cae589115d454aa1293d5a9cf01013291",
+    "reviewer": "site-review-R7Rx9zuT0hP3pmWX4qZ7ASCXJwARY-h0oy84UNcMzlU",
+    "source_sha256": "a02b79004d942c559e5b82298756f5a49b48b9f66211f2e2f2dbd8cefbf83989",
+    "target_digest": "70e21859024deadf8217af179f662522971d83277fb4596acab31ceeb18523c2"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "G. C. Shephard"
+    ],
+    "locator": "Problem 77, Partial and Related Results, necessary condition",
+    "path": "README.md",
+    "prior_credit": "In the extended CCCG 2010 paper, Erik D. Demaine, Martin L. Demaine, Anna Lubiw, Arlo Shallit and Jonah L. Shallit credit G. C. Shephard for this necessary condition. TOPP 77 states it under partial results.",
+    "revision": "5964275cae589115d454aa1293d5a9cf01013291",
+    "sha256": "a02b79004d942c559e5b82298756f5a49b48b9f66211f2e2f2dbd8cefbf83989"
+  },
+  "source_digest": "a02b79004d942c559e5b82298756f5a49b48b9f66211f2e2f2dbd8cefbf83989",
+  "sources": {
+    "README.md": {
+      "sha256": "a02b79004d942c559e5b82298756f5a49b48b9f66211f2e2f2dbd8cefbf83989"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Analysis.InnerProductSpace.PiL2\nimport Mathlib.Analysis.Convex.Hull\nimport Mathlib.LinearAlgebra.AffineSpace.AffineMap\nimport Mathlib.Data.List.Chain\n\nabbrev Plane77 := EuclideanSpace ℝ (Fin 2)\nabbrev Space77 := EuclideanSpace ℝ (Fin 3)\n\ndef vertices77 (V : Set Space77) : Prop :=\n  V.Finite ∧ (interior (convexHull ℝ V)).Nonempty ∧\n  ∀ v ∈ V, v ∉ convexHull ℝ (V \\ {v})\n\ndef disk77 : Set Plane77 := {p | ∀ i, 0 ≤ p i ∧ p i ≤ 1}\n\nnoncomputable def flip77 (p : Plane77) : Plane77 := !₂[p 1, p 0]\n\ndef development77 (V : Set Space77) (X : Plane77 → Space77) (Y : Plane77 → Plane77) : Prop :=\n  X '' disk77 = frontier (convexHull ℝ V) ∧\n  V ⊆ X '' frontier disk77 ∧\n  (∀ a ∈ disk77, ∀ b ∈ disk77,\n    X a = X b ↔ a = b ∨ (a ∈ frontier disk77 ∧ b = flip77 a)) ∧\n  (∀ a ∈ interior disk77, ∀ b ∈ disk77, Y a = Y b → a = b) ∧\n  ∃ C : Set (Set Plane77), C.Finite ∧ ⋃₀ C = disk77 ∧\n    ∀ T ∈ C, (interior T).Nonempty ∧\n      (∃ a b c : Plane77, T = convexHull ℝ {a,b,c}) ∧\n      (∃ F : Plane77 →ᵃ[ℝ] Space77, Set.EqOn X F T) ∧\n      (∃ F : Plane77 →ᵃ[ℝ] Plane77, Set.EqOn Y F T) ∧\n      ∀ a ∈ T, ∀ b ∈ T, dist (X a) (X b) = dist (Y a) (Y b)\n\ndef edge77 (V : Set Space77) (v w : Space77) : Prop :=\n  v ∈ V ∧ w ∈ V ∧ v ≠ w ∧ ∃ L : Space77 →ₗ[ℝ] ℝ, ∃ k : ℝ,\n    ∀ x ∈ V, L x ≤ k ∧ (L x = k ↔ x = v ∨ x = w)\n\ndef path77 (V : Set Space77) : Prop :=\n  ∃ l : List Space77, l.Nodup ∧ (∀ x, x ∈ l ↔ x ∈ V) ∧ l.IsChain (edge77 V)\n\ndef edgeZipper77 (V : Set Space77) : Prop :=\n  ∃ X Y, development77 V X Y ∧ ∀ a ∈ frontier disk77,\n    ∃ v w, edge77 V v w ∧ X a ∈ convexHull ℝ {v,w}\n\ndef wishpool_target_prop : Prop :=\n  ∀ V, vertices77 V → ¬ path77 V → ¬ edgeZipper77 V",
+    "state": "preparing",
+    "target_digest": "70e21859024deadf8217af179f662522971d83277fb4596acab31ceeb18523c2"
+  },
+  "target_id": "proposition"
+}

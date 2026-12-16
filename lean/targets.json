@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "70e21859024deadf8217af179f662522971d83277fb4596acab31ceeb18523c2",
-      "source": {
-        "revision": "5964275cae589115d454aa1293d5a9cf01013291",
-        "path": "README.md",
-        "sha256": "a02b79004d942c559e5b82298756f5a49b48b9f66211f2e2f2dbd8cefbf83989",
-        "authors": [
-          "G. C. Shephard"
-        ],
-        "locator": "Problem 77, Partial and Related Results, necessary condition",
-        "prior_credit": "In the extended CCCG 2010 paper, Erik D. Demaine, Martin L. Demaine, Anna Lubiw, Arlo Shallit and Jonah L. Shallit credit G. C. Shephard for this necessary condition. TOPP 77 states it under partial results."
-      },
       "reading": {
         "en": {
           "statement": "If the edge graph of a convex polyhedron $P$ has no Hamiltonian path, then $P$ has no zipper unfolding along edges.",
@@ -35,7 +23,43 @@
           "title": "沿棱拉链展开必须有哈密顿路径",
           "value": "检查有限棱图就可能排除全部沿棱拉链展开。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The planar boundary may touch itself or run along itself. No interior point can coincide with another point. The two endpoints of the cut are fixed by the boundary pairing.",
+        "correspondence": {
+          "conclusion": "No development has its entire cut path on the edge graph.",
+          "correspondence": "The closed affine triangles give continuity by pasting. Trace the bottom and right sides from one fixed corner to the other. The fiber rule gives injectivity on this arc and coverage of every vertex. Sort the finitely many vertex preimages. Between successive ones the image is connected and contains no vertex. Take one edge met there and a functional exposing it. On any other edge the maximum can occur only at a vertex, by strict convex combination. The first edge and the finite union of the others are closed, so the entire intervening image stays on the first edge. Continuity puts both successive vertices there. This gives the required list even if either end of the whole cut is inside an edge.",
+          "definitions": "A supporting linear functional attains its maximum on exactly the two endpoints of an edge among the vertices. A Hamiltonian path is a repetition-free list of all vertices with adjacent consecutive entries.",
+          "hypotheses": "Quantify over full-dimensional hulls and assume absence of a spanning simple path in the edge graph.",
+          "reviewer": "site-review-R7Rx9zuT0hP3pmWX4qZ7ASCXJwARY-h0oy84UNcMzlU",
+          "scope": "This implication gives a necessary condition only.",
+          "source_statement": "If the edge graph of a convex polyhedron $P$ has no Hamiltonian path, then $P$ has no zipper unfolding along edges."
+        },
+        "dependencies": "Convex hulls, affine maps, Euclidean distances, interiors and frontiers, supporting linear functionals and list chains.",
+        "domains": "Bounded full-dimensional convex polyhedra in real three-space. Each is recorded by its finite set of extreme vertices.",
+        "evidence": {
+          "audit_sha256": "74788f576932b6522ff2d9da7fe19967d40c54482f5c7a1f5975ed39bd72cc1c",
+          "owner_pull_request": 1,
+          "proposal_sha256": "be83d5f4063031175eeeb933bf1176e58d05cffc43744070d348f45390137635"
+        },
+        "nonvacuity": "The rhombic dodecahedron is an example without a Hamiltonian path.",
+        "preparer": "site-publication-5964275cae589115d454aa1293d5a9cf01013291",
+        "reviewer": "site-review-R7Rx9zuT0hP3pmWX4qZ7ASCXJwARY-h0oy84UNcMzlU",
+        "source_sha256": "a02b79004d942c559e5b82298756f5a49b48b9f66211f2e2f2dbd8cefbf83989",
+        "target_digest": "70e21859024deadf8217af179f662522971d83277fb4596acab31ceeb18523c2"
+      },
+      "source": {
+        "authors": [
+          "G. C. Shephard"
+        ],
+        "locator": "Problem 77, Partial and Related Results, necessary condition",
+        "path": "README.md",
+        "prior_credit": "In the extended CCCG 2010 paper, Erik D. Demaine, Martin L. Demaine, Anna Lubiw, Arlo Shallit and Jonah L. Shallit credit G. C. Shephard for this necessary condition. TOPP 77 states it under partial results.",
+        "revision": "5964275cae589115d454aa1293d5a9cf01013291",
+        "sha256": "a02b79004d942c559e5b82298756f5a49b48b9f66211f2e2f2dbd8cefbf83989"
+      },
+      "state": "ready",
+      "target_digest": "70e21859024deadf8217af179f662522971d83277fb4596acab31ceeb18523c2"
     }
   }
 }
